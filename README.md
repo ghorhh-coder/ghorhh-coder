@@ -3,6 +3,9 @@
 Full-Stack & AI Product Engineer building TypeScript, Next.js, WebRTC, and MCP/agent tooling.
 
 #### Open-Source Contributions
+[![Effect-TS](https://img.shields.io/badge/Effect--TS-Merged_%2311696-111111?style=for-the-badge&logo=effect&logoColor=white)](https://github.com/Effect-TS/effect/pull/11696)
+[![Taskade](https://img.shields.io/badge/Taskade-Merged_%23172-7C3AED?style=for-the-badge)](https://github.com/taskade/mcp/pull/172)
+
 - **[Effect-TS/effect#11696](https://github.com/Effect-TS/effect/pull/11696)** — Fixed a `Router.blocked` resource leak in Effect's UI runtime by releasing the registration when its `Subscription` stops.
 - **[taskade/mcp#172](https://github.com/taskade/mcp/pull/172)** — Fixed OpenAPI-to-MCP codegen runtime to omit `undefined` keys and skip request bodies on `GET`/`HEAD`, preventing `fetch` failures on optional parameters.
 
