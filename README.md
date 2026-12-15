@@ -1,4 +1,4 @@
-﻿### Hi, I'm Ghor (`ghorhh-coder`)
+### Hi, I'm Ghor (`ghorhh-coder`)
 
 Full-Stack & AI Product Engineer building TypeScript, Next.js, WebRTC, and MCP/agent tooling.
 
@@ -16,5 +16,7 @@ Full-Stack & AI Product Engineer building TypeScript, Next.js, WebRTC, and MCP/a
 - **[ABM Tracker](https://abm-tracker-app.vercel.app/)** — Habit & streak tracking app built with Next.js 16, React 19, and Tailwind CSS ([repo](https://github.com/ghorhh-coder/abm-tracker-app)).
 
 #### Stack & Contact
-- **Core:** TypeScript, React, Next.js, Node.js, Python, Tailwind CSS, WebRTC, WebCrypto, MCP
+- **Core:** TypeScript, Python, React, Next.js, Node.js, Tailwind CSS
+- **Backend & Data:** PostgreSQL, Redis, Supabase, REST / GraphQL, Docker, Cloudflare
+- **Real-Time & AI:** WebRTC, WebCrypto, MCP (Model Context Protocol), LLM Agents
 - **Contact:** [ghorhh473@gmail.com](mailto:ghorhh473@gmail.com) · [X (@GhorKamanSaaS)](https://x.com/GhorKamanSaaS)
