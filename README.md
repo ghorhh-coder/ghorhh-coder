@@ -15,7 +15,7 @@ Full-Stack & AI Product Engineer building TypeScript, Next.js, WebRTC, and MCP/a
 - **[Developer Portfolio](https://portfolio-amber-iota-78.vercel.app/)** — Built with Next.js 16, React 19, TypeScript, Tailwind CSS, GSAP, and Lenis ([repo](https://github.com/ghorhh-coder/portfolio)).
 
 #### Stack & Contact
-- **Core:** TypeScript, Python, React, Next.js, Node.js, Tailwind CSS
-- **Backend & Data:** PostgreSQL, Redis, Supabase, REST / GraphQL, Docker, Cloudflare
-- **Real-Time & AI:** WebRTC, WebCrypto, MCP (Model Context Protocol), LLM Agents
+- **Core:** TypeScript, React, Next.js, Node.js, Tailwind CSS
+- **Backend & Data:** PostgreSQL, Prisma, Redis, Supabase, REST APIs, Vercel
+- **Real-Time & AI:** WebRTC, WebCrypto, WebAssembly, Electron, MCP (Model Context Protocol), LLM Agents
 - **Contact:** [ghorhh473@gmail.com](mailto:ghorhh473@gmail.com) · [X (@GhorKamanSaaS)](https://x.com/GhorKamanSaaS)
