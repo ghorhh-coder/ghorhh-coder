@@ -10,9 +10,12 @@ Full-Stack & AI Product Engineer building TypeScript, Next.js, WebRTC, and MCP/a
 - **[taskade/mcp#172](https://github.com/taskade/mcp/pull/172)** — Fixed OpenAPI-to-MCP codegen runtime to omit `undefined` keys and skip request bodies on `GET`/`HEAD`, preventing `fetch` failures on optional parameters. *(Merged by John Xie, Co-Founder & CEO at Taskade — YC S19)*
 
 #### Selected Projects
+- **[Q-Link v3.0](https://q-link-v3-0.vercel.app/)** ([live](https://q-link-v3-0.vercel.app/) · [architecture](https://github.com/Q-Link-Platform/qlink-app.github.io)) — Full-stack real-time E2EE messaging, social, and WebRTC calling platform across Web, PWA, and Electron Desktop.
+  - **Backend & Data:** Built with Next.js 16 (App Router), PostgreSQL (Supabase), multi-schema Prisma ORM, Upstash Redis (rate limiting & caching), NextAuth v4, and Zod v4 validation.
+  - **Real-Time & Media:** Engineered P2P DTLS-SRTP WebRTC audio/video calling with polite-peer glare resolution, WSS MQTT signaling with dead-peer lease eviction, and HTTPS relay fallbacks.
+  - **Edge & Security:** Zero-knowledge client-side E2EE controls, RFC 9110 ETag caching (`304 Not Modified`), and standalone Electron Windows builds with native tray alerts.
 - **[@realsafe/sdk](https://github.com/ghorhh-coder/realsafe-sdk)** ([npm](https://www.npmjs.com/package/@realsafe/sdk) · [live lab](https://realsafe-web.vercel.app/lab)) — Zero-dependency TypeScript WebRTC mesh & client-side WebCrypto (`ECDH P-256` + `AES-256-GCM`) E2EE SDK for P2P chat, chunked file transfer, and media (39/39 automated crypto & protocol checks in CI).
-- **[Q-Link v3.0](https://q-link-v3-0.vercel.app/)** — Real-time messaging and social platform ([docs](https://github.com/ghorhh-coder/qlink-app.github.io)).
-- **[Developer Portfolio](https://portfolio-amber-iota-78.vercel.app/)** — Built with Next.js 16, React 19, TypeScript, Tailwind CSS, GSAP, and Lenis ([repo](https://github.com/ghorhh-coder/portfolio)).
+- **[Developer Portfolio](https://portfolio-amber-iota-78.vercel.app/)** ([repo](https://github.com/ghorhh-coder/portfolio)) — Built with Next.js 16, React 19, TypeScript, Tailwind CSS v4, GSAP, and Lenis.
 
 #### Stack & Contact
 - **Core:** TypeScript, React, Next.js, Node.js, Tailwind CSS
