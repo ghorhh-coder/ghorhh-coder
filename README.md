@@ -19,6 +19,6 @@ Full-Stack & AI Product Engineer building TypeScript, Next.js, WebRTC, and MCP/a
 
 #### Stack & Contact
 - **Core:** TypeScript, React, Next.js, Node.js, Tailwind CSS
-- **Backend & Data:** PostgreSQL, Prisma, Redis, Supabase, REST APIs, Vercel
-- **Real-Time & AI:** WebRTC, WebCrypto, WebAssembly, Electron, MCP (Model Context Protocol), LLM Agents
+- **Backend & Data:** Python, FastAPI, PostgreSQL, Prisma, Redis, Supabase, REST APIs, Vercel
+- **Real-Time & AI:** WebRTC, WebCrypto, WebAssembly, Electron, MCP (Model Context Protocol), LangGraph, Vector DBs (pgvector / Pinecone), LLM Agents
 - **Contact:** [ghorhh473@gmail.com](mailto:ghorhh473@gmail.com) · [X (@GhorKamanSaaS)](https://x.com/GhorKamanSaaS)
